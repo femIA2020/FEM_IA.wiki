@@ -1,5 +1,5 @@
 
-#FEMIA 
+
 
 ###  Proyecto realizado durante la edicion Latam Saturdays.AI  por el equipo Plata.
 
@@ -8,6 +8,7 @@
 * Fernando ([@ferBV](https://github.com/ferBV))
 * Monica ([@monicasoria](https://github.com/monicasoria))
 * Christian ([@gnurock](https://github.com/gnurock))
+* Andres (andres413pq@gmail.com)
 
 ### Descripción 
 
@@ -19,15 +20,15 @@ de justicia con perspectiva de género y el acceso de
 las mujeres a la justicia.
 
 
-### ### Hipótesis
+###  Hipótesis
 
 El análisis del procesamiento natural del lenguaje de las sentencias judiciales emitidas por el Poder Judicial Mexicano puede predecir (a) un fallo positivo o negativo en una resolución judicial y (b) si la sentencia está juzgada o no con perspectiva de género.
 
 
-###Objetivo
+### Objetivo
 Construir un modelo de inteligencia artificial que permite saber cuando una sentencia judicial se esta evaluando con perspectiva de genero, 
 
-###Proceso
+### Proceso
 El proceso de programacion en 3 cuadernos de jupyter
 * Crawler descarga de sentencias.
 * Extracción de sentencias
