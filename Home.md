@@ -7,7 +7,7 @@
 ### Integrantes del equipo
 * Fernando ([@ferBV](https://github.com/ferBV))
 * Monica ([@monicasoria](https://github.com/monicasoria))
-* Chrsitian ([@gnurock](https://github.com/gnurock))
+* Christian ([@gnurock](https://github.com/gnurock))
 
 ### Descripción 
 
